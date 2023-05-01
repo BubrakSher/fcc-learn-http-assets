@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "SEO link analyzer",
   "scripts": {
-    "start": "node main.js",
+    "start": "node init && node main.js",
     "test": "jest"
   },
   "author": "wagslane",
